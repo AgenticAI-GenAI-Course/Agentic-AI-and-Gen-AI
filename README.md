@@ -24,4 +24,15 @@ Logical operators, conditional statements (`if` / `elif` / `else`), `while` loop
 
 **Concept notes (PDF):** [Lecture_05-08_Concept_Notes.pdf](Lecture_05-08_Concept_Notes.pdf) is a 12-page summary of Lectures 5-8, with examples, common mistakes and a revision sheet.
 
+## Data Structures and NumPy
+
+Lists, tuples, sets and dictionaries, followed by an introduction to NumPy arrays.
+
+| Notebook | What's inside | Open |
+|---|---|---|
+| [Data_Structures_and_NumPy_Notes.ipynb](Data_Structures_and_NumPy_Notes.ipynb) | Lecture notes: list indexing, methods, looping and slicing, 2-D lists, tuples and unpacking, sets, dictionaries, and NumPy basics (`np.array`, element-wise maths, speed vs lists, `arange`, `linspace`, `shape`, `ndim`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Data_Structures_and_NumPy_Notes.ipynb) |
+| [Data_Structures_and_NumPy_Practice_Questions.ipynb](Data_Structures_and_NumPy_Practice_Questions.ipynb) | 50 questions: 40 MCQs and 10 coding problems, with the answer key and solutions at the end | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Data_Structures_and_NumPy_Practice_Questions.ipynb) |
+
+**Concept notes (PDF):** [Data_Structures_and_NumPy_Concept_Notes.pdf](Data_Structures_and_NumPy_Concept_Notes.pdf) is a 14-page summary with examples, common mistakes, a comparison of the four data structures and a revision sheet.
+
 More lectures will be added as the course goes on.
