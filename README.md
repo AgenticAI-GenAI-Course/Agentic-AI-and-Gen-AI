@@ -35,4 +35,8 @@ Lists, tuples, sets and dictionaries, followed by an introduction to NumPy array
 
 **Concept notes (PDF):** [Data_Structures_and_NumPy_Concept_Notes.pdf](Data_Structures_and_NumPy_Concept_Notes.pdf) is a 14-page summary with examples, common mistakes, a comparison of the four data structures and a revision sheet.
 
+## Career: sample resume
+
+A one-page sample resume for a **Generative AI Engineer**, showing how to present the skills and projects from this course: [PDF](career/Sample_Resume_GenAI_Engineer.pdf) · [editable Word template](career/Sample_Resume_GenAI_Engineer.docx) · [how to adapt it](career/README.md). The candidate and all details in the sample are fictional.
+
 More lectures will be added as the course goes on.

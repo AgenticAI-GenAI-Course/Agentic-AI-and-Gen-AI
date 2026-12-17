@@ -1,2 +1,3 @@
 *.pdf binary
 *.ipynb text eol=lf
+*.docx binary
