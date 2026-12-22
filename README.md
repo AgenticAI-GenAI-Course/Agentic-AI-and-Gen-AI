@@ -63,6 +63,14 @@ Every example runs on **both OpenAI and Gemini**. Add `OPENAI_API_KEY` and `GEMI
 
 **Concept notes (PDF):** [Part_2_Concept_Notes.pdf](Part_2_Concept_Notes.pdf) is a 10-page summary of Part 2 with code for both providers, an errors table, interview questions and a revision sheet.
 
+## Project: Machine Learning + RAG
+
+A beginner-friendly project that joins a machine learning model with a simple RAG pipeline. It needs only an `OPENAI_API_KEY` in Colab Secrets and uses low-cost models (`gpt-6-luna` and `text-embedding-3-small`). The ticket data and documents are fictional and created inside the notebook.
+
+| Notebook | What's inside | Open |
+|---|---|---|
+| [Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb](Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb) | Smart IT support assistant in 14 steps: a logistic regression model predicts whether a ticket will miss its SLA, RAG (load, chunk, embed, retrieve, generate) finds the fix in the support documents, and the language model writes the action plan. Includes a retrieval test, a cost estimate, practice tasks and interview questions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb) |
+
 ## Career: sample resume
 
 A one-page sample resume for a **Generative AI Engineer**, showing how to present the skills and projects from this course: [PDF](career/Sample_Resume_GenAI_Engineer.pdf) · [editable Word template](career/Sample_Resume_GenAI_Engineer.docx) · [how to adapt it](career/README.md). The candidate and all details in the sample are fictional.
