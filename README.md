@@ -48,6 +48,18 @@ From AI to Agentic AI, how a large language model works, the model landscape, an
 
 **Before Part 2:** create your OpenAI and Gemini API keys (Section 4 of the notes) and add them to Colab Secrets as `OPENAI_API_KEY` and `GEMINI_API_KEY`.
 
+## Generative AI, Part 2: Talking to LLMs through APIs
+
+Every example runs on **both OpenAI and Gemini**. Add `OPENAI_API_KEY` and `GEMINI_API_KEY` to Colab Secrets (key icon, Notebook access on) before running. The running example is IT operations: incident tickets, alerts and logs.
+
+| Notebook | What's inside | Open |
+|---|---|---|
+| [Part_2_01_First_API_Calls_OpenAI_and_Gemini.ipynb](Part_2_01_First_API_Calls_OpenAI_and_Gemini.ipynb) | Your first calls to OpenAI and Gemini side by side: the response object (text, finish reason, tokens), system / user / assistant roles, why the API has no memory and how to add it, streaming | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_2_01_First_API_Calls_OpenAI_and_Gemini.ipynb) |
+| [Part_2_02_Settings_Temperature_Tokens_Thinking.ipynb](Part_2_02_Settings_Temperature_Tokens_Thinking.ipynb) | The settings: temperature, top_p, max output tokens and the finish reason, stop sequences, several answers at once, seed, and thinking (reasoning effort / thinking level) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_2_02_Settings_Temperature_Tokens_Thinking.ipynb) |
+| [Part_2_03_Structured_Output_Incident_Triage.ipynb](Part_2_03_Structured_Output_Incident_Triage.ipynb) | Structured output on 20 IT incident tickets: ask vs JSON mode vs JSON Schema, validation and fallbacks, accuracy against correct labels, and automatic assignment to on-shift engineers | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_2_03_Structured_Output_Incident_Triage.ipynb) |
+| [Part_2_04_Tokens_Cost_Limits_Errors.ipynb](Part_2_04_Tokens_Cost_Limits_Errors.ipynb) | Counting tokens, the cost formula and monthly estimates, why chat costs grow, API errors, retries with exponential backoff, and a usage and cost tracker | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_2_04_Tokens_Cost_Limits_Errors.ipynb) |
+| [Part_2_05_Mini_Project_Incident_Log_Analyst.ipynb](Part_2_05_Mini_Project_Incident_Log_Analyst.ipynb) | Mini-project: an incident log analyst that answers only from the evidence, a guardrail test, a prompt-injection check, an investigation checklist and a structured root-cause report with a cost table | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_2_05_Mini_Project_Incident_Log_Analyst.ipynb) |
+
 ## Career: sample resume
 
 A one-page sample resume for a **Generative AI Engineer**, showing how to present the skills and projects from this course: [PDF](career/Sample_Resume_GenAI_Engineer.pdf) · [editable Word template](career/Sample_Resume_GenAI_Engineer.docx) · [how to adapt it](career/README.md). The candidate and all details in the sample are fictional.
