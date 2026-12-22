@@ -35,6 +35,19 @@ Lists, tuples, sets and dictionaries, followed by an introduction to NumPy array
 
 **Concept notes (PDF):** [Data_Structures_and_NumPy_Concept_Notes.pdf](Data_Structures_and_NumPy_Concept_Notes.pdf) is a 14-page summary with examples, common mistakes, a comparison of the four data structures and a revision sheet.
 
+## Generative AI, Part 1: Foundations of Generative AI
+
+From AI to Agentic AI, how a large language model works, the model landscape, and setting up your workbench with OpenAI and Gemini API keys.
+
+| Notebook | What's inside | Open |
+|---|---|---|
+| [Part_1_Foundations_of_GenAI_Notes.ipynb](Part_1_Foundations_of_GenAI_Notes.ipynb) | Notes: the AI family tree, discriminative vs generative models, the generation loop, tokens (with `tiktoken`), embeddings and cosine similarity, attention, training stages, context window, temperature, hallucination, open vs closed and reasoning models, the GenAI stack, getting and paying for OpenAI and Gemini API keys, Colab Secrets, your first call to each provider, the Python patterns used with LLMs, and use cases (including the case studies requested by this batch) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_1_Foundations_of_GenAI_Notes.ipynb) |
+| [Part_1_Practice_Questions.ipynb](Part_1_Practice_Questions.ipynb) | 50 questions: 40 MCQs and 10 coding problems (no API key needed), with the answer key and solutions at the end | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_1_Practice_Questions.ipynb) |
+
+**Concept notes (PDF):** [Part_1_Concept_Notes.pdf](Part_1_Concept_Notes.pdf) is a 10-page summary with examples, key-and-billing steps for both providers, use cases, interview questions and a revision sheet.
+
+**Before Part 2:** create your OpenAI and Gemini API keys (Section 4 of the notes) and add them to Colab Secrets as `OPENAI_API_KEY` and `GEMINI_API_KEY`.
+
 ## Career: sample resume
 
 A one-page sample resume for a **Generative AI Engineer**, showing how to present the skills and projects from this course: [PDF](career/Sample_Resume_GenAI_Engineer.pdf) · [editable Word template](career/Sample_Resume_GenAI_Engineer.docx) · [how to adapt it](career/README.md). The candidate and all details in the sample are fictional.
