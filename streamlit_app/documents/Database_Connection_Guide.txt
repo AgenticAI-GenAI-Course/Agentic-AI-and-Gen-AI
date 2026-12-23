@@ -1,0 +1,3 @@
+The error 'too many connections' means the database connection pool is full. At NorthPeak the orders database allows 200 connections. A common cause is an application that opens connections and does not close them.
+
+To fix a full connection pool, open the DBWatch dashboard and find the application with the most idle connections. Restart that application service first. Do not restart the database, because that stops all orders. If the pool is still full after 10 minutes, call the database team on extension 4410.

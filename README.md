@@ -69,7 +69,9 @@ A beginner-friendly project that joins a machine learning model with a simple RA
 
 | Notebook | What's inside | Open |
 |---|---|---|
-| [Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb](Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb) | Smart IT support assistant in 14 steps: a logistic regression model predicts whether a ticket will miss its SLA, RAG (load, chunk, embed, retrieve, generate) finds the fix in the support documents, and the language model writes the action plan. Includes a retrieval test, a cost estimate, practice tasks and interview questions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb) |
+| [Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb](Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb) | Smart IT support assistant in 17 steps: a logistic regression model predicts whether a ticket will miss its SLA, RAG (load, chunk, embed, store in ChromaDB, retrieve, generate) finds the fix in the support documents, and the language model writes the action plan. The system prompt and the user prompt are built and printed step by step. Includes a retrieval test, a cost estimate, practice tasks and interview questions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Project_ML_and_RAG_Smart_IT_Support_Assistant.ipynb) |
+
+**Deploy it as an app:** the [streamlit_app](streamlit_app) folder has the same project split into one file per step, plus a [guide](streamlit_app/README.md) to run it on your laptop and deploy it on Streamlit Community Cloud.
 
 ## Career: sample resume
 

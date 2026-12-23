@@ -1,0 +1,3 @@
+An account is locked after 5 wrong password attempts. The user sees the message 'your account has been locked'.
+
+To unlock an account, first confirm the identity of the user with a call to their manager. Then unlock the account in the IDCentral tool and ask the user to set a new password. Never send a password by email or chat.

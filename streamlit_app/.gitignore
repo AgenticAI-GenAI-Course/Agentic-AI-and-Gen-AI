@@ -1,0 +1,8 @@
+# Never upload the real key
+.streamlit/secrets.toml
+
+# Created by the code, so there is no need to upload them
+chroma_db/
+models/
+__pycache__/
+.venv/

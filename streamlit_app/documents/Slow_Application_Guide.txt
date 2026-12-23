@@ -1,0 +1,3 @@
+An application is slow when pages take more than 5 seconds to load. Common causes are high CPU usage, a recent release, or a slow report running in the background.
+
+To fix a slow application, check the CPU graph in the AppView dashboard. If CPU is above 85 percent, add one more application server. If the problem started after a release, roll back to the previous version.

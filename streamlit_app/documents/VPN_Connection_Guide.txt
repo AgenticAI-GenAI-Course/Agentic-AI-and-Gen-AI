@@ -1,0 +1,3 @@
+VPN problems usually show error 809 or a message that the server is not responding. The cause is often an expired certificate or a full VPN gateway.
+
+To fix VPN errors, first ask the user to restart the VPN client. Then check the user certificate in the CertDesk portal and renew it if it has expired. If many users are affected, move traffic from gateway vpn-gw-01 to vpn-gw-02.

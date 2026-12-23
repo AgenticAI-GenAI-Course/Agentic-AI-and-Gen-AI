@@ -1,0 +1,3 @@
+A phishing email asks the user to click a link, open an attachment or share a password. It often pretends to come from the bank or the HR team.
+
+When a user reports a phishing email, tell them not to click anything and to forward it to the security team. If the user already clicked the link, disconnect the laptop from the network and reset the password immediately.
