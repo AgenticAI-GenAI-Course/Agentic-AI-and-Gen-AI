@@ -63,6 +63,16 @@ Every example runs on **both OpenAI and Gemini**. Add `OPENAI_API_KEY` and `GEMI
 
 **Concept notes (PDF):** [Part_2_Concept_Notes.pdf](Part_2_Concept_Notes.pdf) is a 10-page summary of Part 2 with code for both providers, an errors table, interview questions and a revision sheet.
 
+## Generative AI, Part 3: Conversational Bots, Image, Voice and Reasoning Models
+
+The bots come from the case studies suggested by the batch. Add `OPENAI_API_KEY` and `GEMINI_API_KEY` to Colab Secrets before running. The live chat cells wait for your message: type `exit` to stop them. Companies and data are fictional.
+
+| Notebook | What's inside | Open |
+|---|---|---|
+| [Part_3_01_Conversational_Bots.ipynb](Part_3_01_Conversational_Bots.ipynb) | How a chatbot remembers, a recipe for system prompts, and three bots: apartment booking (the model talks, Python books), IT incident helpdesk with a ticket summary, and a student tutor that adapts to feedback. Full, window and summary memory, the same bot on Gemini, and a build-your-own-bot exercise | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_3_01_Conversational_Bots.ipynb) |
+| [Part_3_02_Image_Voice_Reasoning.ipynb](Part_3_02_Image_Voice_Reasoning.ipynb) | Reading a chart image, generating an image, text to speech in English and Hindi, speech to text, a voice helpdesk bot, and reasoning models: thinking tokens, effort levels and when thinking is worth the cost | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_3_02_Image_Voice_Reasoning.ipynb) |
+| [Part_3_03_RAG_Chatbot.ipynb](Part_3_03_RAG_Chatbot.ipynb) | A chatbot that explains the modules of an application from its documents: ChromaDB search, rewriting follow-up questions, chat history and a retrieval test (OpenAI key only) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AgenticAI-GenAI-Course/Agentic-AI-and-Gen-AI/blob/main/Part_3_03_RAG_Chatbot.ipynb) |
+
 ## Project: Machine Learning + RAG
 
 A beginner-friendly project that joins a machine learning model with a simple RAG pipeline. It needs only an `OPENAI_API_KEY` in Colab Secrets and uses low-cost models (`gpt-6-luna` and `text-embedding-3-small`). The ticket data and documents are fictional and created inside the notebook.
